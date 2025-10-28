@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+    "answer": "Sam Bankman-Fried",
+    "question_type": "inference_query",
+    "model_answer": "is pretty simple and a little boring: prosecutors must show that certain transactions took place. Whatever records the Southern District of New York has for the"
+  },
+  {
+    "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+    "answer": "Donald Trump",
+    "question_type": "inference_query",
+    "model_answer": "properties. But it’s one of his most expensive. Trump Park Avenue is valued at $US86.4 million, according to Bloomberg"
+  },
+  {
+    "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+    "answer": "Sam Altman",
+    "question_type": "inference_query",
+    "model_answer": "title: WTF is going on at OpenAI? We have theories"
+  },
+  {
+    "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+    "answer": "Yes",
+    "question_type": "comparison_query",
+    "model_answer": "conspiracy theories — is on display in recent reports on how “Jan. 6 Capitol Hill Security Footage Challenges Key Narratives”"
+  },
+  {
+    "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+    "answer": "Caesars Sportsbook",
+    "question_type": "inference_query",
+    "model_answer": "Vermont sportsbook."
+  }
+]

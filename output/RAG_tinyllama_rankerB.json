@@ -1,0 +1,32 @@
+[
+  {
+    "query": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+    "question_type": "inference_query",
+    "model_answer": "The answer to the question is \"Sam Bankman-Fried, the founder of failed cryptocurrency exchange FTX and Alameda Research\"",
+    "answer": "Sam Bankman-Fried"
+  },
+  {
+    "query": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?",
+    "question_type": "inference_query",
+    "model_answer": "The answer to the question is \"Donald Trump, the former president of the United States\"",
+    "answer": "Donald Trump"
+  },
+  {
+    "query": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+    "question_type": "inference_query",
+    "model_answer": "The answer to the question is \"Sam Altman, the co-founder and CEO of OpenAI, whose departure from the company was considered shocking by Fortune and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch\"",
+    "answer": "Sam Altman"
+  },
+  {
+    "query": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?",
+    "question_type": "comparison_query",
+    "model_answer": "The answer to the question is \"Yes, both articles report an increase in revenue related to payment and subscription models\"",
+    "answer": "Yes"
+  },
+  {
+    "query": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?",
+    "question_type": "inference_query",
+    "model_answer": "The answer to the question is \"The online betting platform that provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont is DraftKings\"",
+    "answer": "Caesars Sportsbook"
+  }
+]

@@ -1,0 +1,26 @@
+# Python build/cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Hugging Face / pip caches & large junk
+hf_cache/
+.hf_cache/
+.cache/
+**/.cache/
+**/xet/
+**/hub/
+pip-wheel-metadata/
+*.lock
+
+# Big model weights/checkpoints
+**/*.safetensors
+**/*.bin
+**/checkpoints/
+**/sharded-*/ 
+**/wandb/
+
+# Keep results (JSON) but ignore other bulky outputs
+output/*
+!output/*.json
+!output/*.csv
